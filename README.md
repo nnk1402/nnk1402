@@ -2,7 +2,7 @@
 
 Software Engineering Student · FPT University
 
-Software development · Game modding
+Software development · Game modding · Video editing
 
 ---
 
@@ -19,8 +19,15 @@ Software development · Game modding
   <tr>
     <td><b>Frameworks &amp; Libraries</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=dotnet,nextjs,react&theme=dark" alt=".NET, Next.js, React" height="44">
-      <br><sub>.NET · ASP.NET Core · WPF · Next.js · React</sub>
+      <table>
+        <tr>
+          <td align="center"><img src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" alt=".NET" width="44" height="44"><br><sub>.NET</sub></td>
+          <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt=".NET Core ecosystem" width="44" height="44"><br><sub>ASP.NET Core</sub></td>
+          <td align="center"><img src="https://skillicons.dev/icons?i=windows&amp;theme=dark" alt="Windows desktop development" width="44" height="44"><br><sub>WPF</sub></td>
+          <td align="center"><img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js" width="44" height="44"><br><sub>Next.js</sub></td>
+          <td align="center"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React" width="44" height="44"><br><sub>React</sub></td>
+        </tr>
+      </table>
     </td>
   </tr>
   <tr>

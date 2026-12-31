@@ -2,7 +2,7 @@
 
 Software Engineering Student · FPT University
 
-Software development · Game modding · Video editing
+Software development · Game modding
 
 ---
 
